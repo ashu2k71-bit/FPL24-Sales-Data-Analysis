@@ -40,8 +40,10 @@ report.to_csv("category_report.csv", index=False)
 plt.figure(figsize=(8, 5))
 sns.barplot(
     x=categories.index.tolist(),
-    y=categories.astype(float).tolist()
+    y=categories.astype(float).tolist(),
+    saturation=1
 )
+
 plt.title("Category-wise Sales Revenue")
 plt.xlabel("Category")
 plt.ylabel("Revenue")
